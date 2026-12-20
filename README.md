@@ -35,3 +35,13 @@ wget https://raw.githubusercontent.com/jovwe/shell/main/rocky_dns.sh && chmod +x
 wget https://raw.githubusercontent.com/jovwe/shell/main/add_swap.sh && chmod +x add_swap.sh && ./add_swap.sh
 ```
 
+## singbox-deploy/
+
+多内核（Xray / sing-box / juicity / mita）多协议一键部署脚本：VLESS-REALITY / VLESS-XHTTP / Trojan-REALITY / Hysteria2 / TUIC / Juicity / Mieru，systemd 托管，端口随机（REALITY 固定 443），并内置**公共信任的 Let's Encrypt IP 证书 HTTPS 订阅**（裸 IP、无需域名）。详见 `singbox-deploy/README.md`。
+
+```
+mkdir singbox-deploy && cd singbox-deploy
+wget https://raw.githubusercontent.com/JovWe/shell/main/singbox-deploy/singbox-deploy.sh
+wget https://raw.githubusercontent.com/JovWe/shell/main/singbox-deploy/config.conf
+chmod +x singbox-deploy.sh && sudo bash singbox-deploy.sh install
+```
